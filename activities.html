@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What We Do | KiddoCreative</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 6rem 0 4rem;
+            background: var(--accent);
+            color: var(--white);
+            text-align: center;
+        }
+        .page-header h1 { color: var(--white); }
+
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+        }
+
+        .activity-card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            padding: 0;
+        }
+
+        .activity-img {
+            height: 250px;
+            background: var(--highlight);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .activity-content {
+            padding: 2.5rem;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .tag-workshop { background: var(--secondary); color: var(--white); }
+        .tag-event { background: var(--accent); color: var(--white); }
+        .tag-play { background: var(--highlight); color: var(--text); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Kiddo<span>Creative</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="activities.html" class="active">Activities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Fun Activities!</h1>
+                <p style="font-size: 1.2rem; font-weight: 600;">Check out our current workshops, magical events, and creative play sessions.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="activity-grid">
+                    <!-- Activity 1 -->
+                    <div class="card activity-card">
+                        <div class="activity-img" style="background: #FFE66D;">🎨</div>
+                        <div class="activity-content">
+                            <span class="tag tag-workshop">Workshop</span>
+                            <h3>Little Picassos</h3>
+                            <p style="margin-bottom: 1.5rem;">A 90-minute messy art session where kids explore different textures and colors through painting.</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 800;">Ages 4-8</span>
+                                <a href="contact.html" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Join In!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="card activity-card">
+                        <div class="activity-img" style="background: #4ECDC4;">🎈</div>
+                        <div class="activity-content">
+                            <span class="tag tag-event">Event</span>
+                            <h3>Magical Birthdays</h3>
+                            <p style="margin-bottom: 1.5rem;">Fully customizable party packages including theme decor, games, and a magic show!</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 800;">All Ages</span>
+                                <a href="contact.html" class="btn btn-accent" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity 3 -->
+                    <div class="card activity-card">
+                        <div class="activity-img" style="background: #FF6B6B;">🚀</div>
+                        <div class="activity-content">
+                            <span class="tag tag-play">Creative Play</span>
+                            <h3>Space Explorers</h3>
+                            <p style="margin-bottom: 1.5rem;">An interactive storytelling and play session that takes kids on a trip through the galaxy.</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 800;">Ages 3-6</span>
+                                <a href="contact.html" class="btn btn-highlight" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Blast Off!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activity 4 -->
+                    <div class="card activity-card">
+                        <div class="activity-img" style="background: #F7FFF7; border: 4px dashed var(--secondary);">🎭</div>
+                        <div class="activity-content">
+                            <span class="tag tag-workshop">Workshop</span>
+                            <h3>Puppet Theater</h3>
+                            <p style="margin-bottom: 1.5rem;">Make your own puppets and perform a show on our mini stage. Perfect for building confidence!</p>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 800;">Ages 5-10</span>
+                                <a href="contact.html" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Take Stage</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center; background: var(--white); border-radius: 40px; margin: 0 2rem 4rem;">
+            <div class="container">
+                <h2>Want a custom fun day?</h2>
+                <p style="margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">We can design a creative workshop or event just for your group or school. Let's make something magical together!</p>
+                <a href="contact.html" class="btn btn-accent">Let's Chat!</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">KiddoCreative</div>
+                    <p style="opacity: 0.8;">Making childhood magical through creativity, play, and endless discovery since 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Play Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="activities.html">What We Do</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Fun Stuff</h4>
+                    <ul>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Birthday Packages</a></li>
+                        <li><a href="#">Creative Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Parents</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Safety Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KiddoCreative Play Factory. All rights reserved. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

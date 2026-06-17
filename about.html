@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | KiddoCreative</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 6rem 0 4rem;
+            background: var(--secondary);
+            color: var(--white);
+            text-align: center;
+        }
+        .page-header h1 { color: var(--white); }
+        
+        .story-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-avatar {
+            width: 150px;
+            height: 150px;
+            background: var(--highlight);
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            border: 5px solid var(--white);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .blob-bg {
+            background: var(--highlight);
+            padding: 3rem;
+            border-radius: 50% 50% 30% 70% / 60% 40% 60% 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Kiddo<span>Creative</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Fun Mission!</h1>
+                <p style="font-size: 1.2rem; font-weight: 600;">We're on a mission to sprinkle a little magic on every child's day.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="story-section">
+                    <div class="blob-bg">
+                        <h2 style="color: var(--text);">Building a world of wonder.</h2>
+                    </div>
+                    <div>
+                        <h2 style="color: var(--accent);">How we started...</h2>
+                        <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">KiddoCreative was born in a small backyard with just a box of crayons and a big dream. Our founder, "Coach Joy," believed that children learn best when they are laughing and exploring.</p>
+                        <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">Today, we have a vibrant space filled with colors, music, and the brightest creative minds. We focus on building confidence, curiosity, and kindness through shared playful experiences.</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="background: var(--highlight); padding: 1rem; border-radius: 15px; flex: 1; text-align: center;">
+                                <h3 style="margin-bottom: 0;">5,000+</h3>
+                                <p style="font-weight: 700;">Happy Kids</p>
+                            </div>
+                            <div style="background: var(--secondary); padding: 1rem; border-radius: 15px; flex: 1; text-align: center; color: var(--white);">
+                                <h3 style="margin-bottom: 0; color: var(--white);">200+</h3>
+                                <p style="font-weight: 700;">Parties Hosted</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: var(--white); border-radius: 50px 50px 0 0;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2>Meet the Playmakers!</h2>
+                    <p style="font-size: 1.1rem; opacity: 0.8;">The friendly faces behind the fun factory.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="team-avatar">🌟</div>
+                        <h3>Coach Joy</h3>
+                        <p style="color: var(--accent); font-weight: 700;">Founder & Fun Lead</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-avatar">🎨</div>
+                        <h3>Artist Andy</h3>
+                        <p style="color: var(--accent); font-weight: 700;">Creative Director</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-avatar">🎈</div>
+                        <h3>Party Pat</h3>
+                        <p style="color: var(--accent); font-weight: 700;">Events Wizard</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-avatar">🌈</div>
+                        <h3>Story Sue</h3>
+                        <p style="color: var(--accent); font-weight: 700;">Magic Teller</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">KiddoCreative</div>
+                    <p style="opacity: 0.8;">Making childhood magical through creativity, play, and endless discovery since 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Play Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="activities.html">What We Do</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Fun Stuff</h4>
+                    <ul>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Birthday Packages</a></li>
+                        <li><a href="#">Creative Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Parents</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Safety Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KiddoCreative Play Factory. All rights reserved. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

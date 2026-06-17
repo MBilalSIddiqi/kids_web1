@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | KiddoCreative</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 6rem 0 4rem;
+            background: var(--highlight);
+            color: var(--text);
+            text-align: center;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info h2 { margin-bottom: 2rem; color: var(--accent); }
+        .contact-item { margin-bottom: 2.5rem; }
+        .contact-item h4 { color: var(--secondary); margin-bottom: 0.5rem; font-size: 1.2rem; }
+
+        .form-card {
+            background: var(--white);
+            padding: 3.5rem;
+            border-radius: var(--radius-bold);
+            border: 4px solid var(--secondary);
+            box-shadow: 12px 12px 0 var(--highlight);
+        }
+
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--text); }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            border: 3px solid var(--background);
+            border-radius: 15px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            background: var(--background);
+            transition: var(--transition-playful);
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+            background: var(--white);
+        }
+
+        @media (max-width: 900px) {
+            .contact-layout { grid-template-columns: 1fr; }
+            .form-card { padding: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Kiddo<span>Creative</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Say Hello!</h1>
+                <p style="font-size: 1.2rem; font-weight: 600;">We're always excited to hear from new friends. Let's start the fun!</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <h2>Get in touch!</h2>
+                        <p style="margin-bottom: 3rem; font-size: 1.1rem;">Whether you want to book a magical party, join a workshop, or just say hi, we're here for you!</p>
+                        
+                        <div class="contact-item">
+                            <h4>Fun Factory Location</h4>
+                            <p>123 Rainbow Road, Suite 101</p>
+                            <p>Adventure City, AC 54321</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h4>Magic Line</h4>
+                            <p>(555) PLAY-FUN</p>
+                            <p>Mon-Sat: 9am - 5pm</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h4>Digital Mail</h4>
+                            <p>hello@kiddocreative.com</p>
+                            <p>parties@kiddocreative.com</p>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <form id="playfulContactForm">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="Super Parent">
+                                </div>
+                                <div class="form-group">
+                                    <label for="childName">Child's Name</label>
+                                    <input type="text" id="childName" placeholder="Little Hero">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" required placeholder="you@magicmail.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="reason">Why are you reaching out?</label>
+                                <select id="reason">
+                                    <option value="party">Birthday Party Inquiry</option>
+                                    <option value="workshop">Workshop Signup</option>
+                                    <option value="visit">Book a Play Visit</option>
+                                    <option value="other">Just saying hello!</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Fun Message</label>
+                                <textarea id="message" rows="4" required placeholder="Tell us something exciting!"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-secondary" style="width: 100%;">Send Magic Message!</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">KiddoCreative</div>
+                    <p style="opacity: 0.8;">Making childhood magical through creativity, play, and endless discovery since 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Play Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="activities.html">What We Do</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Fun Stuff</h4>
+                    <ul>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Birthday Packages</a></li>
+                        <li><a href="#">Creative Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Parents</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Safety Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KiddoCreative Play Factory. All rights reserved. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

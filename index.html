@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiddoCreative | Play, Learn & Grow!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        .hero {
+            padding: 8rem 0;
+            background: radial-gradient(circle at 10% 20%, rgba(255, 230, 109, 0.2) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(78, 205, 196, 0.2) 0%, transparent 40%);
+            text-align: center;
+        }
+        .hero h1 {
+            margin-bottom: 1rem;
+            text-shadow: 4px 4px 0 rgba(255, 107, 107, 0.1);
+        }
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            font-weight: 600;
+        }
+        .adventure-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+        .fun-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Kiddo<span>Creative</span></a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Where every day is a new adventure!</h1>
+                <p>Unleash your child's creativity with our vibrant workshops, exciting events, and playful learning sessions.</p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="activities.html" class="btn btn-accent">Jump into Fun!</a>
+                    <a href="about.html" class="btn btn-secondary">Meet the Team</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2>Join the Playroom!</h2>
+                    <p style="font-size: 1.1rem; opacity: 0.8;">Explore our world of imagination and discovery.</p>
+                </div>
+                <div class="adventure-grid">
+                    <div class="card" style="border-color: var(--accent);">
+                        <span class="fun-icon">🎨</span>
+                        <h3>Creative Arts</h3>
+                        <p>From finger painting to clay modeling, we let imagination run wild with colors!</p>
+                    </div>
+                    <div class="card" style="border-color: var(--secondary);">
+                        <span class="fun-icon">🎈</span>
+                        <h3>Party Time</h3>
+                        <p>We host the most magical birthday parties with games, music, and lots of laughter.</p>
+                    </div>
+                    <div class="card" style="border-color: var(--highlight);">
+                        <span class="fun-icon">🌈</span>
+                        <h3>Daily Discovery</h3>
+                        <p>Our interactive sessions help kids learn through play and social interaction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: var(--highlight); border-radius: 40px; margin: 0 2rem;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                    <div>
+                        <h2 style="color: var(--text);">Ready for some magic?</h2>
+                        <p style="margin-bottom: 2.5rem; font-size: 1.1rem;">Our creative space is designed to be the safest and most exciting place for kids to grow and explore.</p>
+                        <a href="contact.html" class="btn btn-accent">Book a Visit!</a>
+                    </div>
+                    <div style="background: var(--white); height: 350px; border-radius: var(--radius-bold); display: flex; align-items: center; justify-content: center; box-shadow: 10px 10px 0 var(--secondary);">
+                        <span style="font-weight: 900; font-size: 1.5rem; color: var(--accent);">[Happy Kids Illustration]</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">KiddoCreative</div>
+                    <p style="opacity: 0.8;">Making childhood magical through creativity, play, and endless discovery since 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Play Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="activities.html">What We Do</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Fun Stuff</h4>
+                    <ul>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Birthday Packages</a></li>
+                        <li><a href="#">Creative Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Parents</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Safety Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KiddoCreative Play Factory. All rights reserved. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
